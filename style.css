@@ -86,3 +86,6 @@ footer { padding: 32px 16px 48px; color: var(--muted); }
 
 .feat { padding-left: 1.2em; margin: 0; }
 .feat li { margin-bottom: 10px; }
+
+.group { font-size: 1.05rem; margin: 24px 0 12px; color: var(--muted); }
+.group:first-of-type { margin-top: 0; }
