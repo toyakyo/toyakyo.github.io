@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1A2B Guess Privacy Policy · Go-OnSoft</title>
+<meta name="description" content="Privacy policy for the 1A2B Guess Android app.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+<a class="brand" href="./">← Go-OnSoft</a>
+<div class="lang" role="group" aria-label="Language">
+<button type="button" data-lang="zh-Hant">中文</button>
+<button type="button" data-lang="en">EN</button>
+</div>
+</header>
+
+<main>
+<!-- ───────────── 中文 ───────────── -->
+<div data-block="zh-Hant">
+<section class="hero">
+<h1>1A2B 猜數字 隱私權政策</h1>
+<p>最後更新:2026 年 12 月 2 日</p>
+</section>
+<section>
+<h2>適用範圍</h2>
+<p>本政策適用於 Go-OnSoft(開發者:TOYA)發布的 Android 應用程式「1A2B 猜數字」(1A2B Guess)。</p>
+</section>
+<section>
+<h2>摘要</h2>
+<p><strong>1A2B 猜數字不會蒐集、上傳或分享任何個人資料。</strong></p>
+</section>
+<section>
+<h2>權限與網路</h2>
+<p>本 App 沒有帳號系統,也不需要網路;不要求「網際網路」或任何其他權限。</p>
+</section>
+<section>
+<h2>資料儲存</h2>
+<p>你的遊戲紀錄、成就與設定只儲存在你的裝置內(App 私有儲存空間),解除安裝或在「設定 → 清除所有紀錄與成就」後即會刪除。</p>
+</section>
+<section>
+<h2>廣告與第三方程式</h2>
+<p>本 App 不含廣告、數據分析、當機回報或任何第三方追蹤程式。因為資料不會離開你的裝置,所以不會出售或與第三方分享。</p>
+</section>
+<section>
+<h2>政策變更</h2>
+<p>本政策若有修改,會更新在此頁面並標示最後更新日期。</p>
+</section>
+<section>
+<h2>聯絡我們</h2>
+<p>對本政策有任何疑問,請來信:<a href="mailto:piscestoya4@gmail.com">piscestoya4@gmail.com</a></p>
+</section>
+</div>
+
+<!-- ───────────── English ───────────── -->
+<div data-block="en" hidden>
+<section class="hero">
+<h1>1A2B Guess Privacy Policy</h1>
+<p>Last updated: December 2, 2026</p>
+</section>
+<section>
+<h2>Scope</h2>
+<p>This policy applies to the "1A2B Guess" Android app published by Go-OnSoft (developer: TOYA).</p>
+</section>
+<section>
+<h2>Summary</h2>
+<p><strong>1A2B Guess does not collect, store off-device, or share any personal information.</strong></p>
+</section>
+<section>
+<h2>Permissions and network</h2>
+<p>The app has no account system and needs no internet connection. It does not request the INTERNET permission or any other permission.</p>
+</section>
+<section>
+<h2>Data storage</h2>
+<p>Your game records, achievements and settings are stored only on your device (app-private storage). They are removed when you uninstall the app or use Settings → "Erase all records &amp; achievements".</p>
+</section>
+<section>
+<h2>Advertising and third-party code</h2>
+<p>The app contains no advertising, analytics, crash-reporting or third-party tracking SDKs. Because nothing leaves your device, nothing is sold or shared with third parties.</p>
+</section>
+<section>
+<h2>Changes</h2>
+<p>Any changes to this policy will be posted on this page with an updated date.</p>
+</section>
+<section>
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:piscestoya4@gmail.com">piscestoya4@gmail.com</a></p>
+</section>
+</div>
+</main>
+
+<footer>
+<small>© <span id="year"></span> TOYA · Go-OnSoft</small>
+</footer>
+
+<script>
+(function () {
+var LANGS = ["zh-Hant", "en"];
+function get() { try { return localStorage.getItem("lang"); } catch (e) { return null; } }
+function set(v) { try { localStorage.setItem("lang", v); } catch (e) { } }
+function apply(lang) {
+document.documentElement.lang = lang;
+document.querySelectorAll("[data-block]").forEach(function (el) {
+el.hidden = el.dataset.block !== lang;
+});
+document.querySelectorAll(".lang button").forEach(function (b) {
+b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
+});
+set(lang);
+}
+var saved = get();
+var nav = (navigator.language || "").toLowerCase();
+apply(LANGS.indexOf(saved) >= 0 ? saved : (nav.indexOf("zh") === 0 ? "zh-Hant" : "en"));
+document.querySelectorAll(".lang button").forEach(function (b) {
+b.addEventListener("click", function () { apply(b.dataset.lang); });
+});
+document.getElementById("year").textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
