@@ -9,7 +9,7 @@ const STRINGS = {
     "works.brighttube": "Chrome 擴充功能,用單選按鈕快速調整 YouTube 影片亮度。",
     "works.quicktruth": "Chrome 擴充功能,在 Facebook 貼文旁顯示 Cofacts 與台灣事實查核中心的查核結果,並提供本機 AI 分析。",
     "works.roaddig": "2012 年承接的公司 Android 專案,接手時僅是半成品,後續重新設計並與政府主管機關討論需求而成。此為紀念性質的全新重製版,以 Kotlin 與 Jetpack Compose 重寫,使用臺南市政府開放資料,在地圖上瀏覽 2021–2023 年共 15,228 件道路挖掘案件,依身分檢視並以照片記錄(含 EXIF 時間與座標)。無後台、資料與照片只存本機。",
-    "works.qtthreads": "Chrome 擴充功能(v1.2.0,中/英/日介面),在 Threads 貼文旁以本機 AI 拆解語意、句型與疑似手法,並新增「整串」功能備好分析整串回覆立場與討論焦點的提問;可整理成可分享的卡片。無任何對外網路請求,不會代為發文。",
+    "works.qtthreads": "Chrome 擴充功能(v1.2.1,中/英/日介面),在 Threads 貼文旁以本機 AI 拆解語意、句型與疑似手法,並新增「整串」功能備好分析整串回覆立場與討論焦點的提問;可整理成可分享的卡片。無任何對外網路請求,不會代為發文。",
     "works.factchecker": "多模型投票式文章可信度查核網站:貼入文章,由多個 AI 模型並行分析,以多數決整合結論並揭露各模型的分歧。QuickTruth 的前身實驗,結果僅供參考。",
     "works.spatial": "空間、車流、人流的互動式模擬小專案集:路口號誌編輯器(鋪路、設號誌、偵測衝突),以及室內人流模擬(比較地面標線對駐足與動線的影響)。純靜態網頁。",
     "works.private": "私有專案",
@@ -76,7 +76,8 @@ const STRINGS = {
     "works.shadowfist": "Godot 4 的橫向捲軸清版遊戲:三位角色、7 關含頭目戰與開場結尾對白,支援 1~2 人同螢幕,連段可取消成必殺技。美術與音效皆由程式生成,並有 7 關自動通關測試。",
     "works.bravesquare": "終端機 JRPG 惡搞小品(純 Python 標準庫):扮演被國王「請款單」打發出門的勇者,闖過 50 關,最後與疲憊的魔王談「退休」。關卡資料全在 JSON,附可達性驗證與固定亂數種子的關卡生成器。",
     "works.eof": "武俠風格的單人 RPG:世界觀、角色設定與 20 章劇本已完稿,目前以 Godot 4 製作 8-bit 風格版本。",
-    "works.mandate": "虛構娛樂的單機模擬遊戲:扮演立法院 113 席之一,隨機生成身分、事件驅動、每個選擇都有代價。事件為預先撰寫的固定事件庫,資料取自政府開放資料;事件匿名、不使用真實人名,與任何政黨、候選人或機關無關。"
+    "works.mandate": "虛構娛樂的單機模擬遊戲:扮演立法院 113 席之一,隨機生成身分、事件驅動、每個選擇都有代價。事件為預先撰寫的固定事件庫,資料取自政府開放資料;事件匿名、不使用真實人名,與任何政黨、候選人或機關無關。",
+    "works.ab1a2b": "經典 1A2B 猜數字益智遊戲(Android):21 種成就、歷史紀錄與數字統計、提示、插旗標記與手寫區,支援 5 種語言與深淺色外觀。離線可玩、無廣告、免註冊,所有資料只存在手機裡。已上架 Google Play。"
   },
   "en": {
     "hero.title": "Hi, I'm TOYA",
@@ -88,7 +89,7 @@ const STRINGS = {
     "works.brighttube": "Chrome extension to adjust YouTube video brightness with simple radio buttons.",
     "works.quicktruth": "Chrome extension that shows Cofacts and Taiwan FactCheck Center results next to Facebook posts, plus on-device AI analysis.",
     "works.roaddig": "A company Android project I took over in 2012 as a half-finished prototype, then redesigned and refined through requirement discussions with a government agency. This is a memorial remake, fully rewritten in Kotlin and Jetpack Compose. Using Tainan City open data, it browses 15,228 road-excavation cases from 2021–2023 on a map, adapts to the viewer's role, and records photos with EXIF time and location. No backend; data and photos stay on the device.",
-    "works.qtthreads": "Chrome extension (v1.2.0; Traditional Chinese, English and Japanese UI) that breaks down Threads posts (meaning, sentence pattern, suspected tactics) with on-device AI, and a new Thread tool that prepares a question about the stance distribution and discussion focus of a whole reply thread; results can be turned into a shareable card. No network requests; it never posts for you.",
+    "works.qtthreads": "Chrome extension (v1.2.1; Traditional Chinese, English and Japanese UI) that breaks down Threads posts (meaning, sentence pattern, suspected tactics) with on-device AI, and a new Thread tool that prepares a question about the stance distribution and discussion focus of a whole reply thread; results can be turned into a shareable card. No network requests; it never posts for you.",
     "works.factchecker": "A multi-model voting article credibility checker: paste an article, several AI models analyse it in parallel, and a majority vote produces the verdict while showing where the models disagree. The predecessor experiment of QuickTruth; results are for reference only.",
     "works.spatial": "A set of interactive simulations of space, traffic and crowds: an intersection signal editor (lay roads, set signals, detect conflicts) and an indoor pedestrian-flow simulator (comparing how floor markings affect dwell and movement). Pure static web pages.",
     "works.private": "Private",
@@ -155,7 +156,8 @@ const STRINGS = {
     "works.shadowfist": "A side-scrolling beat-'em-up in Godot 4: three fighters, seven stages with boss fights and dialogue, 1-2 players on one screen, and combos that cancel into special moves. All art and audio are generated in code, with automated clear-all-seven-stages tests.",
     "works.bravesquare": "A parody terminal JRPG in pure Python: you are a hero sent off with the king's invoice, crossing 50 levels to finally talk retirement with a weary demon lord. Level data lives entirely in JSON, with a reachability validator and a seeded level generator.",
     "works.eof": "A single-player martial-arts RPG: the world, characters and a 20-chapter script are finished, and an 8-bit version is under way in Godot 4.",
-    "works.mandate": "A fictional single-player simulation for entertainment: play one of the 113 seats in Taiwan's legislature with a random identity, event-driven play and a cost to every choice. Events are a fixed, pre-written library built on government open data; they are anonymous, use no real names, and have no connection to any party, candidate or agency."
+    "works.mandate": "A fictional single-player simulation for entertainment: play one of the 113 seats in Taiwan's legislature with a random identity, event-driven play and a cost to every choice. Events are a fixed, pre-written library built on government open data; they are anonymous, use no real names, and have no connection to any party, candidate or agency.",
+    "works.ab1a2b": "The classic 1A2B number-guessing puzzle for Android: 21 achievements, records and digit statistics, hints, flag marking and a scratch pad, in 5 languages with light and dark themes. Offline, no ads, no account; all data stays on the phone. Available on Google Play."
   }
 };
 
