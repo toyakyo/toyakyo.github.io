@@ -77,7 +77,16 @@ const STRINGS = {
     "works.bravesquare": "終端機 JRPG 惡搞小品(純 Python 標準庫):扮演被國王「請款單」打發出門的勇者,闖過 50 關,最後與疲憊的魔王談「退休」。關卡資料全在 JSON,附可達性驗證與固定亂數種子的關卡生成器。",
     "works.eof": "武俠風格的單人 RPG:世界觀、角色設定與 20 章劇本已完稿,目前以 Godot 4 製作 8-bit 風格版本。",
     "works.mandate": "虛構娛樂的單機模擬遊戲:扮演立法院 113 席之一,隨機生成身分、事件驅動、每個選擇都有代價。事件為預先撰寫的固定事件庫,資料取自政府開放資料;事件匿名、不使用真實人名,與任何政黨、候選人或機關無關。",
-    "works.ab1a2b": "經典 1A2B 猜數字益智遊戲(Android):21 種成就、歷史紀錄與數字統計、提示、插旗標記與手寫區,支援 5 種語言與深淺色外觀。離線可玩、無廣告、免註冊,所有資料只存在手機裡。已上架 Google Play。"
+    "works.ab1a2b": "經典 1A2B 猜數字益智遊戲(Android):21 種成就、歷史紀錄與數字統計、提示、插旗標記與手寫區,支援 5 種語言與深淺色外觀。離線可玩、無廣告、免註冊,所有資料只存在手機裡。已上架 Google Play。",
+    "works.apprelo": "Windows 工具:把已安裝程式的資料夾搬到另一個 NTFS 磁碟,並以連結(junction)保留原路徑,搬移前逐項檢查、可復原(早期版本)。",
+    "works.bopo": "用 Rust 寫的常駐小工具:在英文模式下不小心打出注音亂碼時,自動切回中文、刪掉亂碼並重打成中文。單一執行檔約 357 KB,不需執行環境(雛形)。",
+    "works.deskaiquota": "置頂桌面小工具(Tauri v2):把訂閱制 AI 的額度用量與重置時間集中顯示在一個小視窗,由搭配的 Chrome 擴充功能讀取資料,不儲存帳密、不需 API 金鑰。自用專案。",
+    "works.updatehub": "公告搬運助手(Chrome 擴充功能):定時從 RSS、官方網站、Facebook 與 X 擷取最新公告,整理成貼文(可用 Chrome 內建 AI 改寫),審核後發佈到自己的粉絲專頁或社團。",
+    "works.neurodesk": "本地 AI 助手 Chrome 擴充功能:可選 Ollama、LM Studio、Jan 作為後端,並提供網頁右鍵選單把選取文字帶去提問。",
+    "works.cpanel": "Chrome 擴充功能:以可編輯的對照表,在自己的瀏覽器裡把英文 cPanel 介面顯示為正體中文,不更動主機端任何設定或資料。",
+    "works.grokplater": "Chrome 擴充功能:在 X 的貼文上收集標籤並預填問題給獨立版 Grok,取得熱門主題標籤,再用 X 搜尋驗證熱度,發文時一鍵插入。",
+    "works.arcade": "零依賴的街機大廳網站:十台機台、純原生 HTML / CSS / JavaScript,目前五款可玩(清版動作、射擊、格鬥、3D 賽車與最終回合)。",
+    "works.stacklaw": "規則可自由組合的落塊消除遊戲:12×18 直式盤面、2–5 格方塊、五條各自獨立的消除法則與補位後的連鎖加分(Godot 4,網頁版)。玩法與規則系統為自行設計。"
   },
   "en": {
     "hero.title": "Hi, I'm TOYA",
@@ -157,7 +166,16 @@ const STRINGS = {
     "works.bravesquare": "A parody terminal JRPG in pure Python: you are a hero sent off with the king's invoice, crossing 50 levels to finally talk retirement with a weary demon lord. Level data lives entirely in JSON, with a reachability validator and a seeded level generator.",
     "works.eof": "A single-player martial-arts RPG: the world, characters and a 20-chapter script are finished, and an 8-bit version is under way in Godot 4.",
     "works.mandate": "A fictional single-player simulation for entertainment: play one of the 113 seats in Taiwan's legislature with a random identity, event-driven play and a cost to every choice. Events are a fixed, pre-written library built on government open data; they are anonymous, use no real names, and have no connection to any party, candidate or agency.",
-    "works.ab1a2b": "The classic 1A2B number-guessing puzzle for Android: 21 achievements, records and digit statistics, hints, flag marking and a scratch pad, in 5 languages with light and dark themes. Offline, no ads, no account; all data stays on the phone. Available on Google Play."
+    "works.ab1a2b": "The classic 1A2B number-guessing puzzle for Android: 21 achievements, records and digit statistics, hints, flag marking and a scratch pad, in 5 languages with light and dark themes. Offline, no ads, no account; all data stays on the phone. Available on Google Play.",
+    "works.apprelo": "A Windows tool that moves an installed program's folder to another NTFS drive and keeps the original path working through a junction, with checks before every move and the ability to undo (early release).",
+    "works.bopo": "A tiny Rust background tool: when Zhuyin is accidentally typed in English mode, it switches back to Chinese, deletes the garbage and retypes it as Chinese. A single executable of about 357 KB with no runtime needed (prototype).",
+    "works.deskaiquota": "An always-on-top desktop widget (Tauri v2) that gathers the usage quotas and reset times of subscription AI services in one small window, fed by a companion Chrome extension, with no stored passwords and no API keys. A personal-use project.",
+    "works.updatehub": "An announcement-relay Chrome extension: it periodically collects the latest announcements from RSS, official websites, Facebook and X, turns them into posts (optionally rewritten by Chrome's built-in AI), and publishes them to your own page or group after review.",
+    "works.neurodesk": "A local-AI assistant Chrome extension: choose Ollama, LM Studio or Jan as the backend, and send selected text from any page to ask about it through the right-click menu.",
+    "works.cpanel": "A Chrome extension that shows the English cPanel interface in Traditional Chinese in your own browser through an editable translation table, without changing anything on the server.",
+    "works.grokplater": "A Chrome extension that collects hashtags from posts on X and pre-fills a question for standalone Grok to find trending tags, then verifies their popularity with X search and inserts them in one click when you post.",
+    "works.arcade": "A zero-dependency arcade lobby of ten cabinets in plain HTML, CSS and JavaScript; five are playable so far (brawler, shooter, fighter, 3D racer and a finale).",
+    "works.stacklaw": "A falling-block puzzle with freely combinable rules: a 12×18 board, 2-5 cell pieces, five independent elimination rules and chain scoring after refill (Godot 4, web build). The gameplay and rule system are my own design."
   }
 };
 
