@@ -68,6 +68,7 @@ const STRINGS = {
     "works.g.tools": "應用程式與工具",
     "works.g.ai": "AI 與查核",
     "works.g.game": "遊戲與模擬",
+    "works.liver": "即時讀取遊戲視窗畫面,認出日文後翻成繁體中文並蓋回原位;辨識與翻譯在自己的電腦上執行(需安裝 Ollama 與翻譯模型)。",
     "works.retrox": "以本機 AI(Ollama)進行文字在地化的翻譯工具:保護特殊標記、限制譯文長度並自動重試、產生繁體中文字型,以圖形介面操作。",
     "works.desktidy": "整理 Windows 桌面圖示的小工具:依用途自動分成約 15 個可拖曳、可縮放的半透明群組(約 1,300 個關鍵字),記住位置與手動分類,支援多螢幕,不搬動或刪除實際檔案。",
     "works.sysmon": "本機系統監控儀表板:CPU、記憶體、網路、磁碟與 GPU 趨勢圖,並顯示本機 AI 工具(Stable Diffusion、Ollama)的狀態,超過門檻自動變色。",
@@ -86,7 +87,7 @@ const STRINGS = {
     "works.neurodesk": "本地 AI 助手 Chrome 擴充功能:可選 Ollama、LM Studio、Jan、Chrome 內建 AI(Gemini Nano)作為後端,並提供網頁右鍵選單把選取文字帶去提問。",
     "works.cpanel": "Chrome 擴充功能:以可編輯的對照表,在自己的瀏覽器裡把英文 cPanel 介面顯示為正體中文,不更動主機端任何設定或資料。",
     "works.grokplater": "Chrome 擴充功能:在 X 的貼文上收集標籤並預填問題給獨立版 Grok,取得熱門主題標籤,再用 X 搜尋驗證熱度,發文時一鍵插入。",
-    "works.arcade": "零依賴的街機大廳網站:十台機台、純原生 HTML / CSS / JavaScript,目前五款可玩(清版動作、射擊、格鬥、3D 賽車與最終回合)。",
+    "works.arcade": "零依賴的街機大廳網站:十台機台、純原生 HTML / CSS / JavaScript,目前七款可玩(清版動作、落塊消除、兩款射擊、格鬥、3D 賽車與最終回合)。",
     "works.stacklaw": "規則可自由組合的落塊消除遊戲:12×18 直式盤面、2–5 格方塊、五條各自獨立的消除法則與補位後的連鎖加分(Godot 4,網頁版)。玩法與規則系統為自行設計。"
   },
   "en": {
@@ -158,6 +159,7 @@ const STRINGS = {
     "works.g.tools": "Apps & tools",
     "works.g.ai": "AI & fact-checking",
     "works.g.game": "Games & simulation",
+    "works.liver": "Reads a game window in real time, recognizes the Japanese text, translates it into Traditional Chinese and draws it back in place; recognition and translation run on your own PC (requires Ollama and a translation model).",
     "works.retrox": "A text-localization and translation tool driven by local AI (Ollama): it protects special tokens, limits translation length with automatic retries, generates Traditional Chinese fonts, and has a graphical front end.",
     "works.desktidy": "A Windows desktop icon organizer: it sorts shortcuts by purpose into about 15 draggable, resizable translucent groups (about 1,300 keywords), remembers positions and manual choices, supports multiple monitors, and never moves or deletes real files.",
     "works.sysmon": "A local system-monitoring dashboard: CPU, memory, network, disk and GPU trend charts, plus the status of local AI tools (Stable Diffusion, Ollama), with colors that change past your thresholds.",
@@ -176,7 +178,7 @@ const STRINGS = {
     "works.neurodesk": "A local-AI assistant Chrome extension: choose Ollama, LM Studio, Jan or Chrome's built-in Gemini Nano as the backend, and send selected text from any page to ask about it through the right-click menu.",
     "works.cpanel": "A Chrome extension that shows the English cPanel interface in Traditional Chinese in your own browser through an editable translation table, without changing anything on the server.",
     "works.grokplater": "A Chrome extension that collects hashtags from posts on X and pre-fills a question for standalone Grok to find trending tags, then verifies their popularity with X search and inserts them in one click when you post.",
-    "works.arcade": "A zero-dependency arcade lobby of ten cabinets in plain HTML, CSS and JavaScript; five are playable so far (brawler, shooter, fighter, 3D racer and a finale).",
+    "works.arcade": "A zero-dependency arcade lobby of ten cabinets in plain HTML, CSS and JavaScript; seven are playable (brawler, falling-block puzzle, two shooters, fighter, 3D racer and a finale).",
     "works.stacklaw": "A falling-block puzzle with freely combinable rules: a 12×18 board, 2-5 cell pieces, five independent elimination rules and chain scoring after refill (Godot 4, web build). The gameplay and rule system are my own design."
   }
 };
